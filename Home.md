@@ -1,10 +1,10 @@
-Welcome to the SA-Biostatistics wiki!
+Welcome to the SCC Biostatistics wiki!
 
-This is a wiki for BU Biostatistics SCC users. All contents will be BU biostats oriented.
+This is a wiki for BU Biostatistics SCC users. All contents will be related to Biostatistics. 
 
 ## Contact Information
 
-Student Ambassador: Hanfei Xu
+Student Ambassador: Yuxuan Wang
 
 Email: rcs_sa_biostats@scc.bu.edu
 
